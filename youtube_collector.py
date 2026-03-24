@@ -5,7 +5,7 @@ import json
 from datetime import datetime
 
 GOOGLE_API_KEY = "GOOGLE_API_KEY"
-CHANNEL_ID = "UCGcA8N5I896cVz6l4q1grmg" # Team Carai Chanel
+CHANNEL_ID = "UCGcA8N5I896cVz6l4q1grmg" # Team Carai Channel
 
 def get_youtube_service(api_key):
     return build('youtube', 'v3', developerKey=api_key)
